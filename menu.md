@@ -31,3 +31,5 @@ Aqui reunimos pratos deliciosos criados pela equipe PacocaScript.
 
 - [Sopa de Macarrão](sopas/SopaDeMacarrão.md)
 
+- [Sopa de Legumes](sopas/sopa-de-legumes.md)
+
