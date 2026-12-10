@@ -31,6 +31,8 @@ Aqui reunimos pratos deliciosos criados pela equipe PacocaScript.
 
 - [Sopa de Macarrão](sopas/SopaDeMacarrão.md)
 
+- [Pão com Pão](massas/pao-com-pao.md)
+
 - [Sopa de Ninho de Andorinha](sopas/sopa-de-ninho-de-andorinha.md)
 
 - [Sopa de Legumes](sopas/sopa-de-legumes.md)
