@@ -25,6 +25,7 @@ Aqui reunimos pratos deliciosos criados pela equipe PacocaScript.
 
 - [Lasanha de Frango com Queijo](massas/lasanha-de-frango-com-queijo.md)
 - [pão de queijo](massas/pão-de-queijo.md)
+- [Macarrão Cremoso com Requeijão](massas/macarrao-cremoso-com-requeijao.md)
   
 
 - [Strogonoff de Frango](carnes/strogonoff.md)
