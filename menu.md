@@ -24,11 +24,13 @@ Aqui reunimos pratos deliciosos criados pela equipe PacocaScript.
 - [Salada de Maionese Cremosa](saladas/SaladaDeMaioneseCremosa.md)
 
 - [Lasanha de Frango com Queijo](massas/lasanha-de-frango-com-queijo.md)
+
 - [pão de queijo](massas/pão-de-queijo.md)
   
-
 - [Strogonoff de Frango](carnes/strogonoff.md)
 
 - [Sopa de Macarrão](sopas/SopaDeMacarrão.md)
 
 - [Sopa de Ninho de Andorinha](sopas/sopa-de-ninho-de-andorinha.md)
+
+- [Sopa de Legumes](sopas/sopa-de-legumes.md)
