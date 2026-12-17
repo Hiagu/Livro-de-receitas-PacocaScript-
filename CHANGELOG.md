@@ -21,17 +21,16 @@ e o projeto adota o Versionamento Semântico (https://semver.org/lang/pt-BR/).
 - Templates de Issue e Pull Request na pasta `.github/`.
 - Guia de contribuição em `CONTRIBUTING.md`.
 - Personas em `docs/PERSONAS.md` e acordos de qualidade (DoR e DoD) em `docs/DOD_DOR.md`.
-- Visão do produto em `docs/PRODUCT_VISION.md`.
-- Relatório da revisão externa em `docs/revisao-externa.md`.
+- Visão do produto em `docs/PRODUCT_VISION.MD` (#59).
+- Relatório da revisão externa em `docs/revisao-externa.md` (#53).
 
 ### Changed
-- Template de Issue movido para `.github/ISSUE_TEMPLATE/nova-receita.md`, com a label alinhada ao DoR (#PR2).
-- Rodapé da receita Macarrão Cremoso com Requeijão padronizado com os botões Voltar à Categoria e Voltar ao Menu Principal (#PR1).
+- Template de Issue renomeado para `.github/nova-receita.md` (#57).
+- Rodapé da receita Macarrão Cremoso com Requeijão padronizado com os botões Voltar à Categoria e Voltar ao Menu Principal (#61).
 
 ### Fixed
-- Corrigido o link da receita Pão de Queijo no `menu.md`(#55).
+- Corrigido o link da receita Pão de Queijo no `menu.md`, que levava a um erro 404 (#55).
 - Removido o item vazio da lista de receitas no `menu.md` (#55).
-- Corrigido o nome da persona Guilhemer Silva em `docs/DOD_DOR.md` (#PR1).
 
 [Unreleased]: https://github.com/Hiagu/Livro-de-receitas-PacocaScript-/compare/v1.0.0...HEAD
 [1.0.0]: https://github.com/Hiagu/Livro-de-receitas-PacocaScript-/releases/tag/v1.0.0
