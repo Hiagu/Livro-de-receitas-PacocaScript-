@@ -20,4 +20,4 @@
 
 ---
 
-[Voltar para Massas](./) | [Voltar para o Menu Principal](../menu.md)
+[Voltar para Massas](.) | [Voltar para o Menu Principal](../menu.md)
